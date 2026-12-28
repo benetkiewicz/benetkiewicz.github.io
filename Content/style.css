@@ -5,6 +5,7 @@
     --line: #d6e0ea;
     font: 1.0625rem/1.6 system-ui, sans-serif;
     color: #40546b;
+    background: #fff;
     border-top: 5px solid var(--brick);
 }
 
@@ -26,13 +27,12 @@ h1, h2, h3 {
 }
 
 h1 {
-    font-size: clamp(2.15rem, 5vw, 3.75rem);
+    font-size: clamp(2.15rem, 1.5rem + 3vw, 3.75rem);
     font-weight: 750;
-    letter-spacing: -0.035em;
 }
 
 h2 {
-    font-size: clamp(1.45rem, 3vw, 1.8rem);
+    font-size: clamp(1.45rem, 1.2rem + 0.8vw, 1.8rem);
     margin-bottom: 1.25rem;
 }
 
@@ -44,7 +44,8 @@ h3 {
 a {
     color: var(--link);
     font-weight: 650;
-    text-decoration: underline 0.08em;
+    text-decoration: underline;
+    text-decoration-thickness: 0.08em;
     text-underline-offset: 0.2em;
 }
 
@@ -69,7 +70,7 @@ header {
     margin-block: 1rem;
     max-width: 44ch;
     text-wrap: pretty;
-    font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+    font-size: clamp(1.1rem, 1.05rem + 0.35vw, 1.3rem);
 }
 
 nav, .profiles {
