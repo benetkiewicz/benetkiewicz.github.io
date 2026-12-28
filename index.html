@@ -5,7 +5,7 @@
         <link href="Content/style.css" rel="stylesheet" />
         <link rel="canonical" href="https://benetkiewicz.pl" />
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-        <meta name="viewport" content="width=device-width">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Piotr Benetkiewicz online business card. Kind-of-CV of experienced web developer."> 
         <script type="application/ld+json">
             {
@@ -16,7 +16,8 @@
                 "sameAs": [
                   "https://benetkiewicz.github.io",
                   "https://www.linkedin.com/in/piotrbenetkiewicz",
-                  "https://github.com/benetkiewicz"
+                  "https://github.com/benetkiewicz",
+                  "https://frameyourbricks.com/about/"
                 ],
                 "jobTitle": "Senior Software Engineer",
                 "affiliation": {
@@ -38,58 +39,61 @@
         <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon-180x180.png" />
     </head>
     <body>
-        <div id="fancyTop"></div>
-
-        <div class="container">
-            <section class="header">
-                <div class="minw300">
-                    <h1>Piotr Benetkiewicz portfolio</h1>
-                </div>
-                <div class="maxw500">
-                    <p>My name is Piotr Benetkiewicz and I am software developer, mostly working with .NET technologies for web.</p>
-                    <p>Whatever brings you here, business or pleasure, please use whatever service mentioned here to contact me or learn about me.</p>
-                </div>
-            </section>
-
-            <section class="tiles">
-                <a class="tile" href="http://www.cdn-training.com">
-                    <img src="images/cdn-training.png" alt="Fastly CDN Training">
-                    <h2>CDN Training</h2>
-                    <p>In-Depth training on Fastly CDN and related technologies.</p>
-                </a>
-                <a class="tile" href="https://www.edcdatabase.com/">
-                    <img src="images/icon-edc.png" alt="EDC Database">
-                    <h2>EDC Database</h2>
-                    <p>Digital catalog for everyday carry setups.</p>
-                </a>
-                <a class="tile" href="https://github.com/benetkiewicz">
-                    <img src="images/icon-github.png" alt="Github">
-                    <h2>GitHub</h2>
-                    <p>My pet projects code repo. Small tools, custom libraries and some demo projects. Everything c#/.net related. </p>
-                </a>
-                <a class="tile" href="http://pl.linkedin.com/in/piotrbenetkiewicz/">
-                    <img src="images/icon-linkedin.png" alt="Linkedin">
-                    <h2>LinkedIn</h2>
-                    <p>My carrier path digitized. See my education, employees, what I learned and what I teach.</p>
-                </a>
-                <a class="tile" href="mailto:pbenetkiewicz@gmail.com">
-                    <img src="images/icon-email.png" alt="Email">
-                    <h2>Email</h2>
-                    <p>Good old email if you have something to say.</p>
-                </a>
-                <a class="tile" href="/blog/">
-                    <img src="images/icon-blog.png" alt="Programmer Diary Blog">
-                    <h2>Diary of a programmer</h2>
-                    <p>Blog about software development, mostly focused on .NET.</p>
-                </a>
-            </section>
-        </div>
-        
-
-        <div class="footer">
+        <header>
             <div>
-                <p>All rights reserved. &copy; Piotr Benetkiewicz</p>
+                <h1>Piotr Benetkiewicz</h1>
+                <p class="intro">I build web applications with C# and .NET. I also teach developers how to make sites faster with Fastly.</p>
+                <nav aria-label="Contact and profiles">
+                    <a href="mailto:pbenetkiewicz@gmail.com">pbenetkiewicz@gmail.com</a>
+                    <div class="profiles">
+                        <a href="https://github.com/benetkiewicz">GitHub</a>
+                        <a href="https://www.linkedin.com/in/piotrbenetkiewicz/">LinkedIn</a>
+                    </div>
+                </nav>
             </div>
-        </div>
+            <img class="workstation" src="images/workstation.svg" width="530" height="406" alt="">
+        </header>
+
+        <main>
+            <section aria-labelledby="projects">
+                <h2 id="projects">Selected projects</h2>
+                <ul role="list">
+                    <li>
+                        <h3>
+                            <a href="https://www.cdn-training.com/">
+                                <img src="images/cdn-training.png" width="128" height="128" alt="">
+                                CDN Training
+                            </a>
+                        </h3>
+                        <p>Hands-on lessons in caching and content delivery with Fastly.</p>
+                    </li>
+                    <li>
+                        <h3>
+                            <a href="https://www.edcdatabase.com/">
+                                <img src="images/icon-edc.png" width="128" height="129" alt="">
+                                EDC Database
+                            </a>
+                        </h3>
+                        <p>A photo catalog of everyday carry kits, down to the tools in each pocket.</p>
+                    </li>
+                    <li>
+                        <h3>
+                            <a href="https://frameyourbricks.com/">
+                                <img src="images/icon-frameyourbricks.png" width="128" height="128" alt="">
+                                Frame Your Bricks
+                            </a>
+                        </h3>
+                        <p>Free plans for rebuilding LEGO® sets to fit inside a picture frame.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="writing">
+                <h2 id="writing">Technical writing</h2>
+                <p><a href="/blog/">Diary of a .NET programmer</a> is my archive of articles on C#, Roslyn and Azure from 2014 to 2017.</p>
+            </section>
+        </main>
+
+        <footer>&copy; Piotr Benetkiewicz</footer>
     </body>
 </html>
